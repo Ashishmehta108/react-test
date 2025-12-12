@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskMaster</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <h1>TaskMaster</h1>
+    </header>
+
+    <main class="main-content">
+      <form class="add-task-form">
+        <label> Add Tasks</label>
+        <input
+          type="text"
+          name="task-title"
+          class="task-input"
+          placeholder="Write a task name..."
+        />
+
+        <textarea
+          name="task-description"
+          class="task-desc"
+          placeholder="A few details about your task..."
+        ></textarea>
+
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+      <div class="tasks-container">
+        <section class="task-list">
+          <div class="task-card">
+            <div class="task-info">
+              <span class="task-title">Task 1</span>
+
+              <p class="task-text">Just a sample task description here.</p>
+
+              <span class="priority high">High Priority</span>
+            </div>
+
+            <button class="btn-delete">Delete</button>
+          </div>
+        </section>
+        <section class="task-list">
+          <div class="task-card">
+            <div class="task-info">
+              <span class="task-title">Task 1</span>
+
+              <p class="task-text">Just a sample task description here.</p>
+
+              <span class="priority medium">Medium Priority</span>
+            </div>
+
+            <button class="btn-delete">Delete</button>
+          </div>
+        </section>
+        <section class="task-list">
+          <div class="task-card">
+            <div class="task-info">
+              <span class="task-title">Task 1</span>
+
+              <p class="task-text">Just a sample task description here.</p>
+
+              <span class="priority low">Low Priority</span>
+            </div>
+
+            <button class="btn-delete">Delete</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Created by Ashish Mehta</p>
+    </footer>
+  </body>
+</html>
